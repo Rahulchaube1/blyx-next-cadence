@@ -1,0 +1,28 @@
+{
+  "name": "blyx-next-cadence",
+  "displayName": "Next Cadence for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Find the first cadence tick at or after a time, anchored to an initial tick. Period must be positive.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/next_cadence.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-next-cadence.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

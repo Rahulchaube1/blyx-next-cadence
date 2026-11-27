@@ -1,0 +1,12 @@
+{
+  "next_cadence": {
+    "prefix": "next_cadence",
+    "body": "next_cadence(${1:origin}, ${2:period}, ${3:time})",
+    "description": "Next Cadence \u00b7 Find the first cadence tick at or after a time, anchored to an initial tick. Period must be positive."
+  },
+  "Import next_cadence": {
+    "prefix": "use_next_cadence",
+    "body": "use vendor::next_cadence::next_cadence;",
+    "description": "Import the installed Next Cadence module"
+  }
+}
