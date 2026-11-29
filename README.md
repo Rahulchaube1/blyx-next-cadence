@@ -6,6 +6,9 @@ Find the first cadence tick at or after a time, anchored to an initial tick. Per
 
 Calendar, time and scheduling · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-next-cadence](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-next-cadence.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-next-cadence)
+
 ## Function
 
 ```blyx
